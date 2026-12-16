@@ -1,0 +1,1725 @@
+{
+  "measurement": {
+    "id": "2d0YqP2bAe6gj5tkp00021hBF",
+    "type": "ping",
+    "status": "finished",
+    "createdAt": "2026-12-16T11:09:40.675Z",
+    "updatedAt": "2026-12-16T11:09:43.633Z",
+    "target": "ec2.af-south-1.amazonaws.com",
+    "probesCount": 25,
+    "locations": [
+      {
+        "country": "ZA",
+        "limit": 2
+      },
+      {
+        "country": "KE",
+        "limit": 2
+      },
+      {
+        "country": "NG",
+        "limit": 2
+      },
+      {
+        "country": "TZ",
+        "limit": 2
+      },
+      {
+        "country": "EG",
+        "limit": 2
+      },
+      {
+        "country": "GH",
+        "limit": 2
+      },
+      {
+        "country": "RW",
+        "limit": 2
+      },
+      {
+        "country": "UG",
+        "limit": 2
+      },
+      {
+        "country": "MA",
+        "limit": 2
+      },
+      {
+        "country": "GB",
+        "limit": 2
+      },
+      {
+        "country": "DE",
+        "limit": 2
+      },
+      {
+        "country": "NL",
+        "limit": 2
+      },
+      {
+        "country": "FR",
+        "limit": 2
+      },
+      {
+        "country": "US",
+        "limit": 2
+      },
+      {
+        "country": "IN",
+        "limit": 2
+      },
+      {
+        "country": "AE",
+        "limit": 2
+      }
+    ],
+    "measurementOptions": {
+      "packets": 5,
+      "protocol": "TCP",
+      "port": 443
+    },
+    "results": [
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Southern Africa",
+          "country": "ZA",
+          "state": null,
+          "city": "Johannesburg",
+          "asn": 395092,
+          "longitude": 28.04,
+          "latitude": -26.2,
+          "network": "Shock Hosting",
+          "tags": [
+            "datacenter-network",
+            "u-zGato"
+          ],
+          "resolvers": [
+            "1.1.1.1",
+            "8.8.8.8",
+            "2606:4700:4700::1111",
+            "2001:4860:4860::8888"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=28.1 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=28.3 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=20.0 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=20.6 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=20.7 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2021 ms\nrtt min/avg/max/mdev = 19.981/23.557/28.309/3.821 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 28.1
+            },
+            {
+              "rtt": 28.3
+            },
+            {
+              "rtt": 20
+            },
+            {
+              "rtt": 20.6
+            },
+            {
+              "rtt": 20.7
+            }
+          ],
+          "stats": {
+            "min": 19.98,
+            "max": 28.31,
+            "avg": 23.56,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Southern Africa",
+          "country": "ZA",
+          "state": null,
+          "city": "Cape Town",
+          "asn": 37053,
+          "longitude": 18.67,
+          "latitude": -33.93,
+          "network": "RSAWEB",
+          "tags": [
+            "eyeball-network",
+            "u-jimaek"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=3.61 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=3.75 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=12.6 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=3.84 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=3.69 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2005 ms\nrtt min/avg/max/mdev = 3.613/5.505/12.636/3.566 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 3.61
+            },
+            {
+              "rtt": 3.75
+            },
+            {
+              "rtt": 12.6
+            },
+            {
+              "rtt": 3.84
+            },
+            {
+              "rtt": 3.69
+            }
+          ],
+          "stats": {
+            "min": 3.613,
+            "max": 12.64,
+            "avg": 5.505,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Eastern Africa",
+          "country": "KE",
+          "state": null,
+          "city": "Nairobi",
+          "asn": 329239,
+          "longitude": 36.82,
+          "latitude": -1.28,
+          "network": "Xcobean Systems",
+          "tags": [
+            "eyeball-network"
+          ],
+          "resolvers": [
+            "8.8.8.8",
+            "9.9.9.9"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=69.7 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=69.3 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=69.8 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=69.7 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=69.7 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2071 ms\nrtt min/avg/max/mdev = 69.331/69.643/69.765/0.158 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 69.7
+            },
+            {
+              "rtt": 69.3
+            },
+            {
+              "rtt": 69.8
+            },
+            {
+              "rtt": 69.7
+            },
+            {
+              "rtt": 69.7
+            }
+          ],
+          "stats": {
+            "min": 69.33,
+            "max": 69.76,
+            "avg": 69.64,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Eastern Africa",
+          "country": "KE",
+          "state": null,
+          "city": "Ruiru",
+          "asn": 328856,
+          "longitude": 37.07,
+          "latitude": -1.03,
+          "network": "VIJIJI CONNECT",
+          "tags": [
+            "eyeball-network"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=72.9 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=74.8 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=76.4 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=91.6 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=644 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2646 ms\nrtt min/avg/max/mdev = 72.871/192.023/644.413/226.292 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 72.9
+            },
+            {
+              "rtt": 74.8
+            },
+            {
+              "rtt": 76.4
+            },
+            {
+              "rtt": 91.6
+            },
+            {
+              "rtt": 644
+            }
+          ],
+          "stats": {
+            "min": 72.87,
+            "max": 644.4,
+            "avg": 192,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Western Africa",
+          "country": "NG",
+          "state": null,
+          "city": "Lagos",
+          "asn": 214354,
+          "longitude": 3.39,
+          "latitude": 6.45,
+          "network": "SiteHUB Agency",
+          "tags": [
+            "datacenter-network",
+            "u-JohnFilch123"
+          ],
+          "resolvers": [
+            "1.1.1.1",
+            "private",
+            "2001:4860:4860::8888",
+            "2001:4860:4860::4444"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=1 time=56.5 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=2 time=56.5 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=3 time=56.6 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=4 time=56.5 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=5 time=56.5 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.249.129) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2057 ms\nrtt min/avg/max/mdev = 56.475/56.534/56.637/0.058 ms",
+          "resolvedAddress": "13.246.249.129",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 56.5
+            },
+            {
+              "rtt": 56.5
+            },
+            {
+              "rtt": 56.6
+            },
+            {
+              "rtt": 56.5
+            },
+            {
+              "rtt": 56.5
+            }
+          ],
+          "stats": {
+            "min": 56.47,
+            "max": 56.64,
+            "avg": 56.53,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Western Africa",
+          "country": "NG",
+          "state": null,
+          "city": "Lagos",
+          "asn": 8849,
+          "longitude": 3.39,
+          "latitude": 6.45,
+          "network": "Melbikomas",
+          "tags": [
+            "datacenter-network",
+            "u-gbzret4d"
+          ],
+          "resolvers": [
+            "213.183.35.254",
+            "93.189.59.254"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=1 time=58.6 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=2 time=56.7 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=3 time=56.7 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=4 time=58.4 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=5 time=57.6 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.245.29) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2061 ms\nrtt min/avg/max/mdev = 56.709/57.614/58.578/0.803 ms",
+          "resolvedAddress": "13.246.245.29",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 58.6
+            },
+            {
+              "rtt": 56.7
+            },
+            {
+              "rtt": 56.7
+            },
+            {
+              "rtt": 58.4
+            },
+            {
+              "rtt": 57.6
+            }
+          ],
+          "stats": {
+            "min": 56.71,
+            "max": 58.58,
+            "avg": 57.61,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Northern Africa",
+          "country": "EG",
+          "state": null,
+          "city": "Cairo",
+          "asn": 136907,
+          "longitude": 31.25,
+          "latitude": 30.06,
+          "network": "HUAWEI CLOUDS",
+          "tags": [
+            "datacenter-network",
+            "u-moonteach"
+          ],
+          "resolvers": [
+            "private",
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=177 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=177 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=177 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=176 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=177 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2178 ms\nrtt min/avg/max/mdev = 176.379/176.930/177.214/0.319 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 177
+            },
+            {
+              "rtt": 177
+            },
+            {
+              "rtt": 177
+            },
+            {
+              "rtt": 176
+            },
+            {
+              "rtt": 177
+            }
+          ],
+          "stats": {
+            "min": 176.4,
+            "max": 177.2,
+            "avg": 176.9,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Northern Africa",
+          "country": "EG",
+          "state": null,
+          "city": "Alexandria",
+          "asn": 8452,
+          "longitude": 29.92,
+          "latitude": 31.2,
+          "network": "TE-AS",
+          "tags": [
+            "eyeball-network"
+          ],
+          "resolvers": [
+            "private",
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=1 time=175 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=2 time=177 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=3 time=177 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=4 time=178 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=5 time=176 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.245.29) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2176 ms\nrtt min/avg/max/mdev = 175.258/176.600/177.623/0.968 ms",
+          "resolvedAddress": "13.246.245.29",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 175
+            },
+            {
+              "rtt": 177
+            },
+            {
+              "rtt": 177
+            },
+            {
+              "rtt": 178
+            },
+            {
+              "rtt": 176
+            }
+          ],
+          "stats": {
+            "min": 175.3,
+            "max": 177.6,
+            "avg": 176.6,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Western Africa",
+          "country": "GH",
+          "state": null,
+          "city": "Accra",
+          "asn": 37271,
+          "longitude": -0.2,
+          "latitude": 5.56,
+          "network": "Workonline Communications(Pty)",
+          "tags": [
+            "eyeball-network",
+            "u-fragtion"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=64.0 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=63.7 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=63.4 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=63.6 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=63.7 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2066 ms\nrtt min/avg/max/mdev = 63.399/63.686/64.016/0.198 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 64
+            },
+            {
+              "rtt": 63.7
+            },
+            {
+              "rtt": 63.4
+            },
+            {
+              "rtt": 63.6
+            },
+            {
+              "rtt": 63.7
+            }
+          ],
+          "stats": {
+            "min": 63.4,
+            "max": 64.02,
+            "avg": 63.69,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Eastern Africa",
+          "country": "UG",
+          "state": null,
+          "city": "Kampala",
+          "asn": 328998,
+          "longitude": 32.58,
+          "latitude": 0.32,
+          "network": "Uganda Internet eXchange Point",
+          "tags": [
+            "datacenter-network",
+            "u-fragtion"
+          ],
+          "resolvers": [
+            "196.49.82.177",
+            "9.9.9.9",
+            "1.1.1.1"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=77.7 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=88.2 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=81.6 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=92.7 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=92.3 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2093 ms\nrtt min/avg/max/mdev = 77.665/86.501/92.690/5.967 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 77.7
+            },
+            {
+              "rtt": 88.2
+            },
+            {
+              "rtt": 81.6
+            },
+            {
+              "rtt": 92.7
+            },
+            {
+              "rtt": 92.3
+            }
+          ],
+          "stats": {
+            "min": 77.67,
+            "max": 92.69,
+            "avg": 86.5,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AF",
+          "region": "Northern Africa",
+          "country": "MA",
+          "state": null,
+          "city": "Fes",
+          "asn": 136258,
+          "longitude": -5,
+          "latitude": 34.03,
+          "network": "BrainStorm Network",
+          "tags": [
+            "datacenter-network",
+            "u-gbzret4d"
+          ],
+          "resolvers": [
+            "8.8.8.8",
+            "8.8.4.4",
+            "2001:4860:4860::8888",
+            "2001:4860:4860::8844"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=162 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=175 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=186 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=1209 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=170 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2710 ms\nrtt min/avg/max/mdev = 162.407/380.583/1209.111/414.335 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 162
+            },
+            {
+              "rtt": 175
+            },
+            {
+              "rtt": 186
+            },
+            {
+              "rtt": 1209
+            },
+            {
+              "rtt": 170
+            }
+          ],
+          "stats": {
+            "min": 162.4,
+            "max": 1209,
+            "avg": 380.6,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "EU",
+          "region": "Northern Europe",
+          "country": "GB",
+          "state": null,
+          "city": "London",
+          "asn": 16276,
+          "longitude": 0.08,
+          "latitude": 51.48,
+          "network": "OVH",
+          "tags": [
+            "datacenter-network",
+            "u-mslepko"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=141 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=141 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=141 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=141 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=142 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2142 ms\nrtt min/avg/max/mdev = 140.725/141.155/141.725/0.345 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 141
+            },
+            {
+              "rtt": 141
+            },
+            {
+              "rtt": 141
+            },
+            {
+              "rtt": 141
+            },
+            {
+              "rtt": 142
+            }
+          ],
+          "stats": {
+            "min": 140.7,
+            "max": 141.7,
+            "avg": 141.2,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "EU",
+          "region": "Northern Europe",
+          "country": "GB",
+          "state": null,
+          "city": "London",
+          "asn": 14061,
+          "longitude": -0.13,
+          "latitude": 51.51,
+          "network": "DigitalOcean",
+          "tags": [
+            "eyeball-network"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=1 time=149 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=2 time=149 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=3 time=148 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=4 time=149 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=5 time=147 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.245.29) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2148 ms\nrtt min/avg/max/mdev = 147.325/148.534/149.261/0.755 ms",
+          "resolvedAddress": "13.246.245.29",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 149
+            },
+            {
+              "rtt": 149
+            },
+            {
+              "rtt": 148
+            },
+            {
+              "rtt": 149
+            },
+            {
+              "rtt": 147
+            }
+          ],
+          "stats": {
+            "min": 147.3,
+            "max": 149.3,
+            "avg": 148.5,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "EU",
+          "region": "Western Europe",
+          "country": "DE",
+          "state": null,
+          "city": "Falkenstein",
+          "asn": 24940,
+          "longitude": 12.37,
+          "latitude": 50.48,
+          "network": "Hetzner Online",
+          "tags": [
+            "datacenter-network",
+            "u-arnebr"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=153 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=151 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=151 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=151 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=151 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2153 ms\nrtt min/avg/max/mdev = 151.074/151.573/153.217/0.823 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 153
+            },
+            {
+              "rtt": 151
+            },
+            {
+              "rtt": 151
+            },
+            {
+              "rtt": 151
+            },
+            {
+              "rtt": 151
+            }
+          ],
+          "stats": {
+            "min": 151.1,
+            "max": 153.2,
+            "avg": 151.6,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "EU",
+          "region": "Western Europe",
+          "country": "DE",
+          "state": null,
+          "city": "Frankfurt",
+          "asn": 31898,
+          "longitude": 8.63,
+          "latitude": 50.1,
+          "network": "Oracle",
+          "tags": [
+            "oci-eu-frankfurt-1",
+            "oci",
+            "datacenter-network",
+            "u-watn3y"
+          ],
+          "resolvers": [
+            "9.9.9.9",
+            "2620:fe::fe",
+            "8.8.8.8",
+            "2001:4860:4860::8888",
+            "1.1.1.1",
+            "2606:4700:4700::1111"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=145 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=146 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=146 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=146 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=146 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2146 ms\nrtt min/avg/max/mdev = 145.422/145.604/145.675/0.095 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 145
+            },
+            {
+              "rtt": 146
+            },
+            {
+              "rtt": 146
+            },
+            {
+              "rtt": 146
+            },
+            {
+              "rtt": 146
+            }
+          ],
+          "stats": {
+            "min": 145.4,
+            "max": 145.7,
+            "avg": 145.6,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "EU",
+          "region": "Western Europe",
+          "country": "NL",
+          "state": null,
+          "city": "Amsterdam",
+          "asn": 31898,
+          "longitude": 4.89,
+          "latitude": 52.37,
+          "network": "Oracle",
+          "tags": [
+            "oci-eu-amsterdam-1",
+            "oci",
+            "datacenter-network"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=1 time=145 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=2 time=150 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=3 time=145 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=4 time=150 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=5 time=145 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.245.29) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2145 ms\nrtt min/avg/max/mdev = 144.654/146.816/149.675/2.313 ms",
+          "resolvedAddress": "13.246.245.29",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 145
+            },
+            {
+              "rtt": 150
+            },
+            {
+              "rtt": 145
+            },
+            {
+              "rtt": 150
+            },
+            {
+              "rtt": 145
+            }
+          ],
+          "stats": {
+            "min": 144.7,
+            "max": 149.7,
+            "avg": 146.8,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "EU",
+          "region": "Western Europe",
+          "country": "NL",
+          "state": null,
+          "city": "Amsterdam",
+          "asn": 60781,
+          "longitude": 4.89,
+          "latitude": 52.37,
+          "network": "LeaseWeb",
+          "tags": [
+            "datacenter-network",
+            "u-zGato"
+          ],
+          "resolvers": [
+            "1.1.1.1",
+            "8.8.8.8"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=1 time=146 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=2 time=145 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=3 time=146 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=4 time=150 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=5 time=145 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.245.29) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2146 ms\nrtt min/avg/max/mdev = 145.118/146.448/149.922/1.785 ms",
+          "resolvedAddress": "13.246.245.29",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 146
+            },
+            {
+              "rtt": 145
+            },
+            {
+              "rtt": 146
+            },
+            {
+              "rtt": 150
+            },
+            {
+              "rtt": 145
+            }
+          ],
+          "stats": {
+            "min": 145.1,
+            "max": 149.9,
+            "avg": 146.4,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "EU",
+          "region": "Western Europe",
+          "country": "FR",
+          "state": null,
+          "city": "Roubaix",
+          "asn": 16276,
+          "longitude": 3.17,
+          "latitude": 50.69,
+          "network": "OVH",
+          "tags": [
+            "datacenter-network",
+            "u-elvis1"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=1 time=144 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=2 time=143 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=3 time=147 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=4 time=144 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=5 time=147 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.249.129) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2150 ms\nrtt min/avg/max/mdev = 143.058/144.946/147.331/1.859 ms",
+          "resolvedAddress": "13.246.249.129",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 144
+            },
+            {
+              "rtt": 143
+            },
+            {
+              "rtt": 147
+            },
+            {
+              "rtt": 144
+            },
+            {
+              "rtt": 147
+            }
+          ],
+          "stats": {
+            "min": 143.1,
+            "max": 147.3,
+            "avg": 144.9,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "EU",
+          "region": "Western Europe",
+          "country": "FR",
+          "state": null,
+          "city": "Lauterbourg",
+          "asn": 51167,
+          "longitude": 8.18,
+          "latitude": 48.98,
+          "network": "Contabo",
+          "tags": [
+            "datacenter-network"
+          ],
+          "resolvers": [
+            "213.136.95.10",
+            "213.136.95.11",
+            "2a02:c207::1:53"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=157 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=156 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=157 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=340 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=153 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2156 ms\nrtt min/avg/max/mdev = 153.394/192.615/339.972/73.690 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 157
+            },
+            {
+              "rtt": 156
+            },
+            {
+              "rtt": 157
+            },
+            {
+              "rtt": 340
+            },
+            {
+              "rtt": 153
+            }
+          ],
+          "stats": {
+            "min": 153.4,
+            "max": 340,
+            "avg": 192.6,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "NA",
+          "region": "Northern America",
+          "country": "US",
+          "state": "CA",
+          "city": "Los Angeles",
+          "asn": 36352,
+          "longitude": -118.24,
+          "latitude": 34.05,
+          "network": "HostPapa",
+          "tags": [
+            "datacenter-network",
+            "u-zGato"
+          ],
+          "resolvers": [
+            "1.1.1.1",
+            "8.8.8.8"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=1 time=279 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=2 time=276 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=3 time=277 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=4 time=279 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=5 time=284 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.245.29) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2285 ms\nrtt min/avg/max/mdev = 276.180/279.145/284.405/2.886 ms",
+          "resolvedAddress": "13.246.245.29",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 279
+            },
+            {
+              "rtt": 276
+            },
+            {
+              "rtt": 277
+            },
+            {
+              "rtt": 279
+            },
+            {
+              "rtt": 284
+            }
+          ],
+          "stats": {
+            "min": 276.2,
+            "max": 284.4,
+            "avg": 279.1,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "NA",
+          "region": "Northern America",
+          "country": "US",
+          "state": "NY",
+          "city": "Buffalo",
+          "asn": 36352,
+          "longitude": -78.88,
+          "latitude": 42.89,
+          "network": "HostPapa",
+          "tags": [
+            "datacenter-network"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=1 time=217 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=2 time=214 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=3 time=210 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=4 time=217 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=5 time=210 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.245.29) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2212 ms\nrtt min/avg/max/mdev = 210.270/213.529/216.683/2.819 ms",
+          "resolvedAddress": "13.246.245.29",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 217
+            },
+            {
+              "rtt": 214
+            },
+            {
+              "rtt": 210
+            },
+            {
+              "rtt": 217
+            },
+            {
+              "rtt": 210
+            }
+          ],
+          "stats": {
+            "min": 210.3,
+            "max": 216.7,
+            "avg": 213.5,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AS",
+          "region": "Southern Asia",
+          "country": "IN",
+          "state": null,
+          "city": "Mumbai",
+          "asn": 31898,
+          "longitude": 72.88,
+          "latitude": 19.07,
+          "network": "Oracle",
+          "tags": [
+            "oci-ap-mumbai-1",
+            "oci",
+            "datacenter-network",
+            "u-ank-tri",
+            "u-ank-tri:ankit"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=1 time=254 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=2 time=248 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=3 time=246 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=4 time=248 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.245.29) on port 443: tcp_conn=5 time=253 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.245.29) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2253 ms\nrtt min/avg/max/mdev = 246.412/249.905/253.778/2.990 ms",
+          "resolvedAddress": "13.246.245.29",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 254
+            },
+            {
+              "rtt": 248
+            },
+            {
+              "rtt": 246
+            },
+            {
+              "rtt": 248
+            },
+            {
+              "rtt": 253
+            }
+          ],
+          "stats": {
+            "min": 246.4,
+            "max": 253.8,
+            "avg": 249.9,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AS",
+          "region": "Southern Asia",
+          "country": "IN",
+          "state": null,
+          "city": "Bengaluru",
+          "asn": 153393,
+          "longitude": 77.59,
+          "latitude": 12.97,
+          "network": "RACKVOLT CLOUD SOLUTIONS",
+          "tags": [
+            "datacenter-network"
+          ],
+          "resolvers": [
+            "208.67.222.222",
+            "208.67.220.220",
+            "2001:4860:4860::8888",
+            "2001:4860:4860::8844"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=1 time=297 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=2 time=283 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=3 time=295 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=4 time=293 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=5 time=290 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.249.129) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2290 ms\nrtt min/avg/max/mdev = 282.593/291.337/296.698/4.947 ms",
+          "resolvedAddress": "13.246.249.129",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 297
+            },
+            {
+              "rtt": 283
+            },
+            {
+              "rtt": 295
+            },
+            {
+              "rtt": 293
+            },
+            {
+              "rtt": 290
+            }
+          ],
+          "stats": {
+            "min": 282.6,
+            "max": 296.7,
+            "avg": 291.3,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AS",
+          "region": "Western Asia",
+          "country": "AE",
+          "state": null,
+          "city": "Dubai",
+          "asn": 9009,
+          "longitude": 55.31,
+          "latitude": 25.08,
+          "network": "M247",
+          "tags": [
+            "datacenter-network",
+            "u-nocwedos"
+          ],
+          "resolvers": [
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=1 time=237 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=2 time=240 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=3 time=242 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=4 time=238 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.249.129) on port 443: tcp_conn=5 time=238 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.249.129) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2238 ms\nrtt min/avg/max/mdev = 236.539/238.976/242.059/1.873 ms",
+          "resolvedAddress": "13.246.249.129",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 237
+            },
+            {
+              "rtt": 240
+            },
+            {
+              "rtt": 242
+            },
+            {
+              "rtt": 238
+            },
+            {
+              "rtt": 238
+            }
+          ],
+          "stats": {
+            "min": 236.5,
+            "max": 242.1,
+            "avg": 239,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      },
+      {
+        "probe": {
+          "continent": "AS",
+          "region": "Western Asia",
+          "country": "AE",
+          "state": null,
+          "city": "Abu Dhabi",
+          "asn": 5384,
+          "longitude": 54.4,
+          "latitude": 24.45,
+          "network": "Emirates Internet",
+          "tags": [
+            "eyeball-network"
+          ],
+          "resolvers": [
+            "private",
+            "private"
+          ]
+        },
+        "result": {
+          "status": "finished",
+          "rawOutput": "PING ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443.\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=1 time=276 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=2 time=273 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=3 time=280 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=4 time=279 ms\nReply from ec2.af-south-1.amazonaws.com (13.246.244.212) on port 443: tcp_conn=5 time=274 ms\n\n--- ec2.af-south-1.amazonaws.com (13.246.244.212) ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 2275 ms\nrtt min/avg/max/mdev = 272.777/276.452/279.685/2.683 ms",
+          "resolvedAddress": "13.246.244.212",
+          "resolvedHostname": "ec2.af-south-1.amazonaws.com",
+          "timings": [
+            {
+              "rtt": 276
+            },
+            {
+              "rtt": 273
+            },
+            {
+              "rtt": 280
+            },
+            {
+              "rtt": 279
+            },
+            {
+              "rtt": 274
+            }
+          ],
+          "stats": {
+            "min": 272.8,
+            "max": 279.7,
+            "avg": 276.5,
+            "total": 5,
+            "loss": 0,
+            "rcv": 5,
+            "drop": 0
+          }
+        }
+      }
+    ]
+  },
+  "analysis": {
+    "rows": [
+      {
+        "probe": "Cape Town, ZA",
+        "network": "RSAWEB",
+        "asn": 37053,
+        "lat": -33.93,
+        "lon": 18.67,
+        "min_rtt_ms": 3.61,
+        "max_distance_km": 361,
+        "distance_to_claim_km": 23,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Johannesburg, ZA",
+        "network": "Shock Hosting",
+        "asn": 395092,
+        "lat": -26.2,
+        "lon": 28.04,
+        "min_rtt_ms": 19.98,
+        "max_distance_km": 1998,
+        "distance_to_claim_km": 1261,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Lagos, NG",
+        "network": "SiteHUB Agency",
+        "asn": 214354,
+        "lat": 6.45,
+        "lon": 3.39,
+        "min_rtt_ms": 56.47,
+        "max_distance_km": 5647,
+        "distance_to_claim_km": 4760,
+        "consistent": true,
+        "resolved": "13.246.249.129"
+      },
+      {
+        "probe": "Lagos, NG",
+        "network": "Melbikomas",
+        "asn": 8849,
+        "lat": 6.45,
+        "lon": 3.39,
+        "min_rtt_ms": 56.71,
+        "max_distance_km": 5671,
+        "distance_to_claim_km": 4760,
+        "consistent": true,
+        "resolved": "13.246.245.29"
+      },
+      {
+        "probe": "Accra, GH",
+        "network": "Workonline Communications(Pty)",
+        "asn": 37271,
+        "lat": 5.56,
+        "lon": -0.2,
+        "min_rtt_ms": 63.4,
+        "max_distance_km": 6340,
+        "distance_to_claim_km": 4808,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Nairobi, KE",
+        "network": "Xcobean Systems",
+        "asn": 329239,
+        "lat": -1.28,
+        "lon": 36.82,
+        "min_rtt_ms": 69.33,
+        "max_distance_km": 6933,
+        "distance_to_claim_km": 4104,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Ruiru, KE",
+        "network": "VIJIJI CONNECT",
+        "asn": 328856,
+        "lat": -1.03,
+        "lon": 37.07,
+        "min_rtt_ms": 72.87,
+        "max_distance_km": 7287,
+        "distance_to_claim_km": 4141,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Kampala, UG",
+        "network": "Uganda Internet eXchange Point",
+        "asn": 328998,
+        "lat": 0.32,
+        "lon": 32.58,
+        "min_rtt_ms": 77.67,
+        "max_distance_km": 7767,
+        "distance_to_claim_km": 4084,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "London, GB",
+        "network": "OVH",
+        "asn": 16276,
+        "lat": 51.48,
+        "lon": 0.08,
+        "min_rtt_ms": 140.7,
+        "max_distance_km": 14070,
+        "distance_to_claim_km": 9664,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Roubaix, FR",
+        "network": "OVH",
+        "asn": 16276,
+        "lat": 50.69,
+        "lon": 3.17,
+        "min_rtt_ms": 143.1,
+        "max_distance_km": 14310,
+        "distance_to_claim_km": 9527,
+        "consistent": true,
+        "resolved": "13.246.249.129"
+      },
+      {
+        "probe": "Amsterdam, NL",
+        "network": "Oracle",
+        "asn": 31898,
+        "lat": 52.37,
+        "lon": 4.89,
+        "min_rtt_ms": 144.7,
+        "max_distance_km": 14470,
+        "distance_to_claim_km": 9685,
+        "consistent": true,
+        "resolved": "13.246.245.29"
+      },
+      {
+        "probe": "Amsterdam, NL",
+        "network": "LeaseWeb",
+        "asn": 60781,
+        "lat": 52.37,
+        "lon": 4.89,
+        "min_rtt_ms": 145.1,
+        "max_distance_km": 14510,
+        "distance_to_claim_km": 9685,
+        "consistent": true,
+        "resolved": "13.246.245.29"
+      },
+      {
+        "probe": "Frankfurt, DE",
+        "network": "Oracle",
+        "asn": 31898,
+        "lat": 50.1,
+        "lon": 8.63,
+        "min_rtt_ms": 145.4,
+        "max_distance_km": 14540,
+        "distance_to_claim_km": 9393,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "London, GB",
+        "network": "DigitalOcean",
+        "asn": 14061,
+        "lat": 51.51,
+        "lon": -0.13,
+        "min_rtt_ms": 147.3,
+        "max_distance_km": 14730,
+        "distance_to_claim_km": 9671,
+        "consistent": true,
+        "resolved": "13.246.245.29"
+      },
+      {
+        "probe": "Falkenstein, DE",
+        "network": "Hetzner Online",
+        "asn": 24940,
+        "lat": 50.48,
+        "lon": 12.37,
+        "min_rtt_ms": 151.1,
+        "max_distance_km": 15110,
+        "distance_to_claim_km": 9404,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Lauterbourg, FR",
+        "network": "Contabo",
+        "asn": 51167,
+        "lat": 48.98,
+        "lon": 8.18,
+        "min_rtt_ms": 153.4,
+        "max_distance_km": 15340,
+        "distance_to_claim_km": 9274,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Fes, MA",
+        "network": "BrainStorm Network",
+        "asn": 136258,
+        "lat": 34.03,
+        "lon": -5,
+        "min_rtt_ms": 162.4,
+        "max_distance_km": 16240,
+        "distance_to_claim_km": 7941,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Alexandria, EG",
+        "network": "TE-AS",
+        "asn": 8452,
+        "lat": 31.2,
+        "lon": 29.92,
+        "min_rtt_ms": 175.3,
+        "max_distance_km": 17530,
+        "distance_to_claim_km": 7341,
+        "consistent": true,
+        "resolved": "13.246.245.29"
+      },
+      {
+        "probe": "Cairo, EG",
+        "network": "HUAWEI CLOUDS",
+        "asn": 136907,
+        "lat": 30.06,
+        "lon": 31.25,
+        "min_rtt_ms": 176.4,
+        "max_distance_km": 17640,
+        "distance_to_claim_km": 7241,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Buffalo, US",
+        "network": "HostPapa",
+        "asn": 36352,
+        "lat": 42.89,
+        "lon": -78.88,
+        "min_rtt_ms": 210.3,
+        "max_distance_km": 21030,
+        "distance_to_claim_km": 13032,
+        "consistent": true,
+        "resolved": "13.246.245.29"
+      },
+      {
+        "probe": "Dubai, AE",
+        "network": "M247",
+        "asn": 9009,
+        "lat": 25.08,
+        "lon": 55.31,
+        "min_rtt_ms": 236.5,
+        "max_distance_km": 23650,
+        "distance_to_claim_km": 7630,
+        "consistent": true,
+        "resolved": "13.246.249.129"
+      },
+      {
+        "probe": "Mumbai, IN",
+        "network": "Oracle",
+        "asn": 31898,
+        "lat": 19.07,
+        "lon": 72.88,
+        "min_rtt_ms": 246.4,
+        "max_distance_km": 24640,
+        "distance_to_claim_km": 8242,
+        "consistent": true,
+        "resolved": "13.246.245.29"
+      },
+      {
+        "probe": "Abu Dhabi, AE",
+        "network": "Emirates Internet",
+        "asn": 5384,
+        "lat": 24.45,
+        "lon": 54.4,
+        "min_rtt_ms": 272.8,
+        "max_distance_km": 27280,
+        "distance_to_claim_km": 7522,
+        "consistent": true,
+        "resolved": "13.246.244.212"
+      },
+      {
+        "probe": "Los Angeles, US",
+        "network": "HostPapa",
+        "asn": 36352,
+        "lat": 34.05,
+        "lon": -118.24,
+        "min_rtt_ms": 276.2,
+        "max_distance_km": 27620,
+        "distance_to_claim_km": 16050,
+        "consistent": true,
+        "resolved": "13.246.245.29"
+      },
+      {
+        "probe": "Bengaluru, IN",
+        "network": "RACKVOLT CLOUD SOLUTIONS",
+        "asn": 153393,
+        "lat": 12.97,
+        "lon": 77.59,
+        "min_rtt_ms": 282.6,
+        "max_distance_km": 28260,
+        "distance_to_claim_km": 8138,
+        "consistent": true,
+        "resolved": "13.246.249.129"
+      }
+    ],
+    "violations": [],
+    "resolved": [
+      "13.246.244.212",
+      "13.246.245.29",
+      "13.246.249.129"
+    ],
+    "feasible": [
+      "Cape Town"
+    ],
+    "verdict": "CONSISTENT (strong)",
+    "why": "A probe in Cape Town, ZA bounds the server within ~361 km, and Cape Town is inside that area."
+  }
+}
